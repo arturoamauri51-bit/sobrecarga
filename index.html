@@ -104,6 +104,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .ok-card ol li{margin-bottom:6px}
 .ok-card .btn{width:100%;justify-content:center;cursor:pointer;font:inherit;font-weight:700}
 .ok-card small{display:block;margin-top:14px;color:var(--mut);font-size:14px}
+.shots{grid-template-columns:repeat(4,1fr)!important}
+@media(max-width:720px){.shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-auto-flow:row!important;grid-auto-columns:auto!important;overflow:visible!important;gap:14px!important}.shots img{border-radius:18px}.shots figcaption{font-size:13px}}
+@media(max-width:620px){#funciones .g3{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}#funciones .g3>*{min-width:0}.disc b{font-size:19px;overflow-wrap:normal;-webkit-hyphens:auto;hyphens:auto}.feat{padding:14px}.feat .ic{width:34px;height:34px;margin-bottom:10px}.feat h3{font-size:17px;margin-bottom:4px;overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}.feat p{font-size:14px;margin:0}
+ .disc{gap:10px}.dif h3{font-size:22px}.phone{width:min(250px,66vw)}}
+@media(max-width:560px){.g5.disc{grid-template-columns:1fr 1fr}.g5.disc .card:last-child{grid-column:1/-1}}
+@media(max-width:420px){nav .btn{padding:8px 12px;font-size:14px;white-space:nowrap}.logo{font-size:20px}}
 </style>
 </head>
 <body>
@@ -140,9 +146,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <span class="eyebrow">Para quién es</span>
     <h2>Entrenes lo que entrenes</h2>
-    <div class="grid g4 disc" style="margin-top:24px">
+    <div class="grid g5 disc" style="margin-top:24px">
       <div class="card"><b>Empezar en el gym</b><span>Básicos y sesiones cortas.</span></div>
       <div class="card"><b>Fisicoculturismo</b><span>Volumen y preparación para competir.</span></div>
+      <div class="card"><b>Powerlifting</b><span>Sentadilla, banca y peso muerto, por fases.</span></div>
       <div class="card"><b>Streetlifting</b><span>Dominadas, fondos y más, con lastre.</span></div>
       <div class="card"><b>Calistenia</b><span>Habilidades como front lever o planche.</span></div>
     </div>
@@ -175,11 +182,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="card feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Tu semana se acomoda</h3><p>Cambia tus días cuando quieras. Lo que falta se ajusta con lo que ya hiciste.</p></div>
       <div class="card feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><h3>Entreno libre</h3><p>¿Solo quieres anotar lo que hiciste hoy? También se puede.</p></div>
       <div class="card feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3>Tu reloj también cuenta</h3><p>Si quieres, conectas Health Connect: pasos, pulso en reposo y sueño para manejar la fatiga.</p></div>
+      <div class="card feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Tu rendimiento</h3><p>Ves si tu fuerza sube mes con mes y cómo terminas cada semana: fresco, normal o cansado.</p></div>
+      <div class="card feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-8M14 7h6v6"/></svg></div><h3>Tu peso, en tendencia</h3><p>Promedio de 7 días y cambio en 3 meses, para ver el avance real y no el de un solo día.</p></div>
+      <div class="card feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8Z"/></svg></div><h3>Calentamiento a tu gusto</h3><p>Series de aproximación con el peso exacto, y calentamiento general si lo quieres.</p></div>
     </div>
     <div class="shots">
-      <figure><img src="s_inicio.webp" alt="Inicio con el entrenamiento de hoy" loading="lazy" width="390" height="844"><figcaption>Tu entrenamiento de hoy</figcaption></figure>
-      <figure><img src="s_hoy.webp" alt="Pantalla de entrenamiento con series, repeticiones y RIR" loading="lazy" width="390" height="844"><figcaption>Anota cada serie</figcaption></figure>
-      <figure><img src="s_progreso.webp" alt="Resumen de progreso con mapa muscular" loading="lazy" width="390" height="844"><figcaption>Tu progreso</figcaption></figure>
+      <figure><img src="s_plan.webp" alt="Plan del día con ejercicios, series y pesos" loading="lazy" width="390" height="844"><figcaption>Tu plan del día</figcaption></figure>
+      <figure><img src="s_semana.webp" alt="Mapa muscular de la semana con entrenos y series" loading="lazy" width="390" height="844"><figcaption>Tu semana, músculo por músculo</figcaption></figure>
+      <figure><img src="s_rend.webp" alt="Rendimiento mensual y fatiga de la semana" loading="lazy" width="390" height="844"><figcaption>Rendimiento y fatiga</figcaption></figure>
+      <figure><img src="s_peso.webp" alt="Peso corporal con promedio y tendencia" loading="lazy" width="390" height="844"><figcaption>Tu peso y su tendencia</figcaption></figure>
     </div>
     <p class="muted" style="font-size:14px;margin-top:10px">Capturas de la app con datos de ejemplo.</p>
   </div>
