@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sobrecarga">
+<meta name="theme-color" content="#0B0D10">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Sobrecarga</title>
+<style>html,body{margin:0;height:100%;background:#0B0D10;color:#9AA3AD;font:15px system-ui,sans-serif}.c{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}</style>
+<script src="config.js"></script>
+</head><body><div class="c" id="m">Cargando Sobrecarga…</div>
+<script>
+/* Versión web: baja la versión publicada más reciente de la app y la abre aquí. Sin internet, abre la última que guardó. */
+(async function(){
+  var L=localStorage,base=SBCFG.url+'/storage/v1/object/public/app/',head='<link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Sobrecarga">';
+  function open(h,v){try{L.setItem('sc.upd.v',String(v));L.removeItem('sc.upd.html');L.removeItem('sc.upd.try')}catch(e){}
+    h=h.replace(/<head>/i,'<head>'+head);document.open();document.write(h);document.close()}
+  try{
+    var ctl=new AbortController();setTimeout(function(){ctl.abort()},12000);
+    var j=await (await fetch(base+'version.json?t='+Date.now(),{cache:'no-store',signal:ctl.signal})).json();
+    var h=L.getItem('web.v')==String(j.v)?L.getItem('web.html'):null;
+    if(!h){h=await (await fetch(base+'index.html?v='+j.v,{cache:'no-store',signal:ctl.signal})).text();
+      if(h.length<50000||h.indexOf('id="app"')<0)throw 0;try{L.setItem('web.html',h);L.setItem('web.v',String(j.v))}catch(e){}}
+    open(h,j.v);
+  }catch(e){var h=L.getItem('web.html');if(h)open(h,L.getItem('web.v'));else document.getElementById('m').textContent='Necesito internet para abrir Sobrecarga la primera vez.'}
+})();
+</script></body></html>
