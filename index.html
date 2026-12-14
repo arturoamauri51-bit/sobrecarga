@@ -78,12 +78,6 @@ details p{margin:10px 0 0;color:#C9C5BE}
 .final p{max-width:46ch;margin:16px auto 26px;color:#C9C5BE}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.plans{grid-template-columns:repeat(4,1fr)}@media(max-width:900px){.plans{grid-template-columns:repeat(2,1fr)}}
-.plan{position:relative;display:flex;flex-direction:column;gap:4px}.plan b{font-family:"Big Shoulders Display";font-size:22px;text-transform:uppercase}
-.plan .pr{font-family:"Big Shoulders Display";font-weight:800;font-size:44px;line-height:1;color:var(--ink)}.plan .muted{font-size:14px}
-.plan em{position:absolute;top:-11px;right:14px;font-style:normal;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--acc);color:#1A0C04}
-.plan.hot{border-color:var(--acc)}
-.plan{min-width:0;padding:18px}@media(max-width:480px){.plan .pr{font-size:34px}.plan em{right:8px;font-size:11px}}
 /* Sobre mí */
 .about{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start;margin-top:26px}
 @media(max-width:820px){.about{grid-template-columns:1fr;gap:24px}}
@@ -115,7 +109,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><rect x="12" y="34" width="9" height="18" rx="2" fill="#F1EEE8" opacity=".55"/><rect x="27.5" y="26" width="9" height="26" rx="2" fill="#F1EEE8" opacity=".8"/><rect x="43" y="17" width="9" height="35" rx="2" fill="#FF7A3D"/><path d="M14 24 L34 10" stroke="#FF7A3D" stroke-width="4" stroke-linecap="round"/><path d="M26 9 L35 9.5 L32 18" fill="none" stroke="#FF7A3D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>SOBRECARGA</a>
-  <div class="links"><a href="#diferente">Por qué</a><a href="#funciones">Funciones</a><a href="#beta">Beta</a><a href="#precios">Precios</a><a href="#dudas">Dudas</a><a class="btn pri" href="#descargar">Únete a la beta</a></div>
+  <div class="links"><a href="#diferente">Por qué</a><a href="#funciones">Funciones</a><a href="#beta">Beta</a><a href="#dudas">Dudas</a><a class="btn pri" href="#descargar">Únete a la beta</a></div>
 </div></nav>
 
 <header class="wrap hero">
@@ -218,16 +212,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="precios">
-  <div class="wrap">
-    <span class="eyebrow">Precios</span>
-    <h2>Precios de lanzamiento</h2>
-    <p class="muted" style="max-width:58ch;margin:0">Mientras dure la beta no pagas. Cuando salga la versión final, estos van a ser los planes, con 10 días de prueba gratis para quien llegue nuevo. Todos incluyen lo mismo; entre más tiempo, menos pagas al mes.</p>
-    <p class="note" style="max-width:58ch;margin:14px 0 0">Son precios de lanzamiento: más adelante pueden subir para quien llegue después, pero si entras con estos, te quedas con tu precio mientras no canceles.</p>
-    <div class="grid plans" style="margin-top:24px"><div class="card plan"><b>Mensual</b><span class="pr">$149</span><span class="muted">al mes</span></div><div class="card plan hot"><em>Recomendado</em><b>Trimestral</b><span class="pr">$399</span><span class="muted">3 meses · $133 al mes</span></div><div class="card plan"><b>Semestral</b><span class="pr">$749</span><span class="muted">6 meses · $125 al mes</span></div><div class="card plan"><em>Mejor precio</em><b>Anual</b><span class="pr">$1,299</span><span class="muted">12 meses · $108 al mes</span></div></div>
-    <p class="muted" style="font-size:14px;margin-top:12px">Precios en pesos mexicanos.</p>
-  </div>
-</section>
+
 
 
 <section id="autor">
@@ -251,8 +236,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <details><summary>¿Necesito internet en el gimnasio?</summary><p>No. Tus series se guardan en el celular y se suben cuando vuelves a tener señal.</p></details>
     <details><summary>¿Puedo guardar mis datos?</summary><p>Sí, desde Perfil exportas todo tu historial cuando quieras.</p></details>
     <details><summary>¿Qué pasa con mis datos?</summary><p>Solo sirven para tu entrenamiento. No se venden ni se comparten, y puedes borrar tu cuenta cuando quieras. <a href="privacidad.html">Aviso de privacidad</a>.</p></details>
-    <details><summary>¿Cuánto cuesta?</summary><p>Mientras esté en beta, nada. Cuando salga la versión final va a costar desde $149 al mes, y menos si eliges un plan más largo. <a href="#precios">Ver precios</a>.</p></details>
-    <details><summary>¿Qué pasa cuando termine la beta?</summary><p>Te aviso antes. Tus registros se quedan en tu cuenta y tú decides si sigues con un plan o no. Si entras con el precio de lanzamiento, te quedas con él mientras no canceles.</p></details>
+    <details><summary>¿Cuánto cuesta?</summary><p>Mientras esté en beta, nada.</p></details>
+    <details><summary>¿Qué pasa cuando termine la beta?</summary><p>Te aviso antes. Tus registros se quedan en tu cuenta y tú decides si sigues.</p></details>
     <details><summary>¿En qué se basa?</summary><p>En libros y estudios de entrenamiento, y en lo que he aprendido entrenando y compitiendo.</p></details>
   </div>
 </section>
